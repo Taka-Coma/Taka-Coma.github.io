@@ -1,5 +1,16 @@
 [
-
+	{
+		"venue": "BMVC 2026",
+		"venue_url": "https://bmvc2026.bmva.org/",
+		"award": "The Lloyds Banking Group Award for Sustainability Research",
+		"award_jp": "持続可能性研究に対する Lloyds 銀行グループ賞",
+		"award_url": "",
+		"paper": {
+			"author": "Trung Thanh Nguyen, Tuan-Anh Vu, Duc Viet Le, Yasutomo Kawanishi, Takahiro Komamizu, Ichiro Ide, Teja Kattenborn",
+			"title": "ForestMamba: Sparse Mamba with Geometry-guided Queries for 3D Forest Point Cloud Segmentation"
+		},
+		"date": "November 2026"
+	},
 	{
 		"venue": "MMAsia 2025",
 		"venue_url": "https://mmasia2025.org/",
@@ -8,11 +19,10 @@
 		"award_url": "https://mmasia2025.org/awards",
 		"paper": {
 			"author": "Junan Chen, Trung Thanh Nguyen, Takahiro Komamizu, Ichiro Ide",
-  		"title": "Q-Adapter: Visual Query Adapter for Extracting Textually-related Features in Video Captioning"
+			"title": "Q-Adapter: Visual Query Adapter for Extracting Textually-related Features in Video Captioning"
 		},
 		"date": "December 2025"
 	},
-
 	{
 		"venue": "FG 2025",
 		"venue_url": "https://fg2025.ieee-biometrics.org/",
@@ -21,11 +31,10 @@
 		"award_url": "",
 		"paper": {
 			"author": "Trung Thanh Nguyen, Yasutomo Kawanishi, Vijay John, Takahiro Komamizu, Ichiro Ide",
-  		"title": "MultiSensor-Home: A Wide-area Multi-modal Multi-view Dataset for Action Recognition and Transformer-based Sensor Fusion"
+			"title": "MultiSensor-Home: A Wide-area Multi-modal Multi-view Dataset for Action Recognition and Transformer-based Sensor Fusion"
 		},
 		"date": "May 2025"
 	},
-
 	{
 		"venue": "ACM MM 2024",
 		"venue_url": "https://2024.acmmm.org/",
@@ -34,11 +43,10 @@
 		"award_url": "https://2024.acmmm.org/awards",
 		"paper": {
 			"author": "Chihaya Matsuhira, Marc A. Kastner, Takahiro Komamizu, Takatsugu Hirayama, Ichiro Ide",
-  		"title": "Investigating Conceptual Blending of a Diffusion Model for Improving Nonword-to-Image Generation"
+			"title": "Investigating Conceptual Blending of a Diffusion Model for Improving Nonword-to-Image Generation"
 		},
 		"date": "October 2024"
 	},
-
 	{
 		"venue": "DEXA 2024",
 		"venue_url": "https://www.dexa.org/dexa2024",
@@ -51,7 +59,6 @@
 		},
 		"date": "August 2024"
 	},
-
 	{
 		"venue": "DEXA 2023",
 		"venue_url": "https://www.dexa.org/dexa2023",
@@ -64,7 +71,6 @@
 		},
 		"date": "August 2023"
 	},
-
 	{
 		"venue": "MVA 2023",
 		"venue_url": "https://www.mva-org.jp/mva2023/",
@@ -77,7 +83,6 @@
 		},
 		"date": "July 2023"
 	},
-
 	{
 		"venue": "ICADL 2022",
 		"venue_url": "https://icadl.net/icadl2022/",
@@ -85,12 +90,11 @@
 		"award_jp": "最優秀論文賞 Runner-up",
 		"award_url": "https://icadl.net/icadl2022/best-paper.html",
 		"paper": {
-			"author" :"Kazuma Kusu, Takahiro Komamizu, Kenji Hatano",
+			"author": "Kazuma Kusu, Takahiro Komamizu, Kenji Hatano",
 			"title": "Towards Efficient Data Access Through Multiple Relationship in Graph-Structured Digital Archives"
-		}, 
+		},
 		"date": "December 2022"
 	},
-
 	{
 		"venue": "JURIX 2018",
 		"venue_url": "http://jurix2018.ai.rug.nl/",
@@ -102,7 +106,6 @@
 		},
 		"date": "December 2018"
 	},
-
 	{
 		"venue": "iiWAS 2015",
 		"venue_url": "http://www.iiwas.org/conferences/iiwas2015/home",
@@ -114,5 +117,4 @@
 		},
 		"date": "December 2015"
 	}
-
 ]
