@@ -46,6 +46,17 @@ SELECT ?publ ?type ?title ?venue ?year ?pages ?volume ?number ?ee ?stream ?ord ?
 SCRIPT_DIR = os.path.dirname(os.path.abspath(__file__))
 PROJECT_ROOT = os.path.dirname(SCRIPT_DIR)
 
+def normalizeTitle(title):
+    """Normalize title for duplicate detection and award lookup"""
+    if not title:
+        return ''
+    # Remove trailing period, convert to lowercase, strip whitespace
+    normalized = title.lower().strip()
+    if normalized.endswith('.'):
+        normalized = normalized[:-1]
+    return normalized
+
+
 with open(os.path.join(PROJECT_ROOT, 'data', 'awards.json'), 'r') as f:
     data = json.load(f)
 
@@ -53,7 +64,7 @@ with open(os.path.join(PROJECT_ROOT, 'data', 'awards.json'), 'r') as f:
     for row in data:
         if 'title' not in row['paper']:
             continue
-        awards[f"{row['paper']['title']}.".lower()] =  row['award']
+        awards[normalizeTitle(row['paper']['title'])] = row['award']
 
 with open(os.path.join(SCRIPT_DIR, 'appendix.json'), 'r') as f:
     adds = json.load(f)
@@ -116,7 +127,10 @@ def formatPaper(paper, style='journal'):
             if a['text'] == 'Takahiro Komamizu'
             else re.sub(r' 000\d', '', a['text']) for a in paper['authors']['author']])
 
-    out = f"{authors}, \"{paper['title'][:-1].replace(' - ', ': ')}\", {paper['venue']}"
+    title = paper['title'].strip()
+    if title.endswith('.'):
+        title = title[:-1]
+    out = f"{authors}, \"{title.replace(' - ', ': ')}\", {paper['venue']}"
 
     if "volume" in paper:
         if style == 'preprint':
@@ -148,8 +162,9 @@ def formatPaper(paper, style='journal'):
             out += f" ([DOI]({paper['ee']}))"
 
 
-    if paper['title'].lower() in awards and style != 'preprint':
-        out += ' --- {{< awards name="' + awards[paper['title'].lower()] + '" >}}'
+    award = awards.get(normalizeTitle(paper['title']))
+    if award and style != 'preprint':
+        out += ' --- {{< awards name="' + award + '" >}}'
 
     if 'note' in paper:
         out += ' --- ' + paper['note']
@@ -174,17 +189,6 @@ def getFirstAuthor(paper):
 def getVenue(paper):
     """Get the venue name for sorting"""
     return paper.get('venue', '')
-
-
-def normalizeTitle(title):
-    """Normalize title for duplicate detection"""
-    if not title:
-        return ''
-    # Remove trailing period, convert to lowercase, strip whitespace
-    normalized = title.lower().strip()
-    if normalized.endswith('.'):
-        normalized = normalized[:-1]
-    return normalized
 
 
 def fetchWithRateLimit(url, params=None, headers=None):
