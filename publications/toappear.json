@@ -63,10 +63,13 @@
 		"authors": {
 			"author": [
 				{
-					"text": "Trung Thanh NGUYEN"
+					"text": "Trung Thanh Nguyen"
 				},
 				{
 					"text": "Tuan-Anh Vu"
+				},
+				{
+					"text": "Duc Viet Le"
 				},
 				{
 					"text": "Yasutomo Kawanishi"
@@ -120,7 +123,66 @@
 		"authors": {
 			"author": [
 				{
-					"text": "Trung Thanh NGUYEN"
+					"text": "Bolin Zhang"
+				},
+				{
+					"text": "Jianhao Li"
+				},
+				{
+					"text": "Chao Yang"
+				},
+				{
+					"text": "Bin Jiang"
+				},
+				{
+					"text": "Takahiro Komamizu"
+				},
+				{
+					"text": "Ichiro Ide"
+				},
+				{
+					"text": "Jiangbo Qian"
+				}
+			]
+		},
+		"title": "Unified Text Encoder With Intra- and Inter-Modal Contrastive Learning for Cross-Modal Recipe Retrieval.",
+		"venue": "IEEE Transactions on Multimedia",
+		"volume": "",
+		"number": "",
+		"pages": "",
+		"year": "2026",
+		"ee": "https://doi.org/10.1109/TMM.2026.3742151"
+	},
+	{
+		"type": "journal",
+		"authors": {
+			"author": [
+				{
+					"text": "Junan Chen"
+				},
+				{
+					"text": "Trung Thanh Nguyen"
+				},
+				{
+					"text": "Takahiro Komamizu"
+				},
+				{
+					"text": "Ichiro Ide"
+				}
+			]
+		},
+		"title": "Grouped Causal Query Adapter for Parameter-Efficient Feature Extraction in Video Captioning.",
+		"venue": "ACM Transactions on Multimedia Computing Communications and Applications.",
+		"pages": "",
+		"year": "2026",
+		"ee": "https://doi.org/10.1145/3872104"
+	},
+	{
+		"type": "journal",
+		"authors": {
+			"author": [
+				{
+					"text": "Trung Thanh Nguyen"
 				},
 				{
 					"text": "Yasutomo Kawanishi"

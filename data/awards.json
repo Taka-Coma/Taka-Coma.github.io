@@ -20,7 +20,7 @@
 		"award_jp": "最優秀学生論文賞",
 		"award_url": "",
 		"paper": {
-			"author": "Trung Thanh NGUYEN, Yasutomo Kawanishi, Vijay John, Takahiro Komamizu, Ichiro Ide",
+			"author": "Trung Thanh Nguyen, Yasutomo Kawanishi, Vijay John, Takahiro Komamizu, Ichiro Ide",
   		"title": "MultiSensor-Home: A Wide-area Multi-modal Multi-view Dataset for Action Recognition and Transformer-based Sensor Fusion"
 		},
 		"date": "May 2025"
