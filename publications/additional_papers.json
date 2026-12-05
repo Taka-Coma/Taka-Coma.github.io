@@ -121,6 +121,22 @@
 		"type": "conference",
 		"authors": {
 			"author": [
+				{ "text": "Tingwei Liu" },
+				{ "text": "Yasutomo Kawanishi" },
+				{ "text": "Takahiro Komamizu" },
+				{ "text": "Ichiro Ide" }
+ 		]},
+  		"title": "Tracking Small Birds by Detection Candidate Region Filtering and Detection History-aware Association.",
+  		"venue": "CV4Animals@CVPR",
+  		"year" : "2024",
+			"key": "CV4Animals@CVPR2024",
+			"note": "Presentation only"
+	},
+
+	{
+		"type": "conference",
+		"authors": {
+			"author": [
  { "text": "Takahiro Yamakoshi" },
  { "text": "Vee Satayamas" },
  { "text": "Hutchatai Chanlekha" },
