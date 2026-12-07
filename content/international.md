@@ -11,6 +11,7 @@ draft: false
 1. Carlos Victorino Padeiro, Tse-Wei Chen, [Takahiro Komamizu](/), Ichiro Ide, "Leveraging Label-free and Gradient-based Pruning for Efficient Neural Networks in Maize Disease Detection", IEEE Transactions on AgriFood Electronics, Vol., No., pp., 2026 ([DOI](https://doi.org/10.1109/TAFE.2026.3711909))
 1. Bolin Zhang, Jianhao Li, Chao Yang, Bin Jiang, [Takahiro Komamizu](/), Ichiro Ide, Jiangbo Qian, "Unified Text Encoder With Intra- and Inter-Modal Contrastive Learning for Cross-Modal Recipe Retrieval", IEEE Transactions on Multimedia, Vol., No., pp., 2026 ([DOI](https://doi.org/10.1109/TMM.2026.3742151))
 1. Junan Chen, Trung Thanh Nguyen, [Takahiro Komamizu](/), Ichiro Ide, "Grouped Causal Query Adapter for Parameter-Efficient Feature Extraction in Video Captioning", ACM Transactions on Multimedia Computing Communications and Applications., pp., 2026 ([DOI](https://doi.org/10.1145/3872104))
+1. Peiyuan Zhu, Hirotaka Kato, Marc A. Kastner, Takatsugu Hirayama, [Takahiro Komamizu](/), Ichiro Ide, "MLLM-Assisted Dataset Construction for Hazard-Aware Guidance for Individuals with Visual Impairments", Multimedia Tools and Applications, Vol., No., pp., 2026 ([DOI]())
 1. Trung Thanh Nguyen, Yasutomo Kawanishi, Vijay John, [Takahiro Komamizu](/), Ichiro Ide , "Action Selection Learning for Weakly Labeled Multi-modal Multi-view Action Recognition", ACM Transactions on Multimedia Computing Communications and Applications., pp., 2025 ([DOI](https://doi.org/10.1145/3744742))
 ----
 ## International Journals

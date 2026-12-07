@@ -182,6 +182,38 @@
 		"authors": {
 			"author": [
 				{
+					"text": "Peiyuan Zhu"
+				},
+				{
+					"text": "Hirotaka Kato"
+				},
+				{
+					"text": "Marc A. Kastner"
+				},
+				{
+					"text": "Takatsugu Hirayama"
+				},
+				{
+					"text": "Takahiro Komamizu"
+				},
+				{
+					"text": "Ichiro Ide"
+				}
+			]
+		},
+		"title": "MLLM-Assisted Dataset Construction for Hazard-Aware Guidance for Individuals with Visual Impairments.",
+		"venue": "Multimedia Tools and Applications",
+		"volume": "",
+		"number": "",
+		"pages": "",
+		"year": "2026",
+		"ee": ""
+	},
+	{
+		"type": "journal",
+		"authors": {
+			"author": [
+				{
 					"text": "Trung Thanh Nguyen"
 				},
 				{
