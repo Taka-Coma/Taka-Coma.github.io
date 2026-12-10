@@ -4,6 +4,9 @@ import requests
 import json
 import re
 import os
+import shutil
+import subprocess
+import sys
 import time
 
 # Minimum delay (seconds) between consecutive requests to DBLP, and how long
@@ -98,6 +101,34 @@ draft: false
 
     with open(os.path.join(PROJECT_ROOT, 'content', 'international.md'), 'w') as f:
         f.write('\n'.join(out))
+
+    notifyNewPapers(fetchAllPapers.new_papers)
+
+
+def notifyNewPapers(new_papers):
+    """Report papers that DBLP returned but the previous cache did not hold."""
+    if not new_papers:
+        print('No new publications on DBLP.')
+        return
+
+    with open(os.path.join(SCRIPT_DIR, 'toappear.json'), 'r') as f:
+        toappear = {normalizeTitle(p.get('title', '')) for p in json.load(f)}
+
+    print(f'\n★ {len(new_papers)} new publication(s) found on DBLP:')
+    for style, paper in new_papers:
+        print(f'  - [{STYLES[style]["text"]}] {paper["title"]} ({paper["venue"]}, {paper["year"]})')
+        if normalizeTitle(paper['title']) in toappear:
+            print('    ↳ also in toappear.json; it may be removed from there now')
+
+    if sys.platform == 'darwin' and shutil.which('osascript'):
+        title = f'{len(new_papers)} new publication(s) on DBLP'
+        message = '\n'.join(p['title'] for _, p in new_papers)
+        # Pass text as arguments so quotes in titles need no escaping
+        subprocess.run(['osascript',
+                        '-e', 'on run argv',
+                        '-e', 'display notification (item 2 of argv) with title (item 1 of argv) sound name "Glass"',
+                        '-e', 'end run',
+                        title, message], check=False)
 
 
 def getContent(style):
@@ -272,12 +303,31 @@ def fetchAllPapers():
 
         result[style].append({'info': paper})
 
+    # Anything whose key the previous cache lacked is new. A style with no
+    # cache file yet (first run) is skipped, or every paper would count as new.
+    for style, hits in result.items():
+        previous = previousKeys(style)
+        if previous is None:
+            continue
+        fetchAllPapers.new_papers += [(style, h['info']) for h in hits
+                                      if h['info']['key'] not in previous]
+
     fetchAllPapers.result = {style: {'result': {'hits': {'hit': hits}}}
                              for style, hits in result.items()}
     return fetchAllPapers.result
 
 
 fetchAllPapers.result = None
+fetchAllPapers.new_papers = []
+
+
+def previousKeys(style):
+    """DBLP keys in the previous cache file, or None if there is none."""
+    try:
+        with open(os.path.join(SCRIPT_DIR, 'international_tmp', f'{style}.json'), 'r') as f:
+            return {h['info'].get('key') for h in json.load(f)['result']['hits']['hit']}
+    except (OSError, ValueError, KeyError):
+        return None
 
 
 def cachedInfo(style, key):
