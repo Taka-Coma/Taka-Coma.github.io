@@ -123,41 +123,6 @@
 		"authors": {
 			"author": [
 				{
-					"text": "Bolin Zhang"
-				},
-				{
-					"text": "Jianhao Li"
-				},
-				{
-					"text": "Chao Yang"
-				},
-				{
-					"text": "Bin Jiang"
-				},
-				{
-					"text": "Takahiro Komamizu"
-				},
-				{
-					"text": "Ichiro Ide"
-				},
-				{
-					"text": "Jiangbo Qian"
-				}
-			]
-		},
-		"title": "Unified Text Encoder With Intra- and Inter-Modal Contrastive Learning for Cross-Modal Recipe Retrieval.",
-		"venue": "IEEE Transactions on Multimedia",
-		"volume": "",
-		"number": "",
-		"pages": "",
-		"year": "2026",
-		"ee": "https://doi.org/10.1109/TMM.2026.3742151"
-	},
-	{
-		"type": "journal",
-		"authors": {
-			"author": [
-				{
 					"text": "Junan Chen"
 				},
 				{
