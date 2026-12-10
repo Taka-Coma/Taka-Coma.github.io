@@ -156,7 +156,7 @@ def formatPaper(paper, style='journal'):
     else:
         authors = ', '.join([f"[{a['text']}](/)"
             if a['text'] == 'Takahiro Komamizu'
-            else re.sub(r' 000\d', '', a['text']) for a in paper['authors']['author']])
+            else re.sub(r' \d{4}$', '', a['text']) for a in paper['authors']['author']])
 
     title = paper['title'].strip()
     if title.endswith('.'):

@@ -76,7 +76,7 @@ def formatPaper(paper, style='journal'):
     else:
         authors = ', '.join(["\\underline{" + abbreviate_name(a['text']) + "}"
             if a['text'] == 'Takahiro Komamizu'
-            else abbreviate_name(re.sub(r' 000\d', '', a['text'])) for a in paper['authors']['author']])
+            else abbreviate_name(re.sub(r' \d{4}$', '', a['text'])) for a in paper['authors']['author']])
 
     out = f"{authors}, \"{paper['title'][:-1].replace(' - ', ': ').replace('&apos;', '\'')}\", {paper['venue'].replace('&', '\\&')}"
 
